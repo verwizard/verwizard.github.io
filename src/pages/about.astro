@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import avatar from '../assets/avatar.jpg';
-import { SITE } from '../consts';
+import { HOME_TOPICS, SITE } from '../consts';
 ---
 
 <BaseLayout title="关于我">
@@ -20,16 +20,12 @@ import { SITE } from '../consts';
     />
     <div>
       <h1 class="about-header__name">{SITE.author}</h1>
-      <p class="about-header__meta">{SITE.description}</p>
+      <p class="about-header__meta">想探索的方向包括{HOME_TOPICS.join('、')}。</p>
     </div>
   </header>
 
   <div class="prose">
-    <p>
-      做具身智能与航天两个方向。两边做的事情其实是同一套：一边让机器按预期动，一边从图像里把状态量出来。
-    </p>
-
-    <h2>具身智能</h2>
+    <h2>电机控制</h2>
 
     <p>
       <strong>无位置传感器电机控制</strong> —— PMSM 的 FOC。有感部分作为入门过渡，主线放在无感。按「抓文献
@@ -63,7 +59,7 @@ import { SITE } from '../consts';
       </thead>
       <tbody>
         <tr>
-          <th scope="row">具身智能</th>
+          <th scope="row">电机控制</th>
           <td>MATLAB / Simulink、FOC、SVPWM、Bode 与稳定裕度分析</td>
         </tr>
         <tr>

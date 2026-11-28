@@ -2,7 +2,7 @@ export const SITE = {
   title: 'overwizard_ma',
   subtitle: '个人博客',
   description:
-    'Embodied AI · Spacecraft 6-DoF Pose Estimation · Sensorless Control of PMSM',
+    'Interests: Embodied AI · Space · Motor Control · Embedded Systems',
   author: 'overwizard_ma',
   url: 'https://verwizard.github.io',
   email: 'overwizard_ma@outlook.com',
@@ -19,16 +19,10 @@ export const NAV = [
   { label: 'About', href: '/about/' },
 ] as const;
 
-export const HOME_INTRO =
-  '一边让机器按预期动，一边从图像里把状态量出来；前者是控制，后者是感知。项目页随进展更新，文章写得慢一些。';
-
-export const HOME_TOPICS = [
-  '具身智能 · 电机控制',
-  '航天 · 位姿估计',
-] as const;
+export const HOME_INTRO = '这里记录我的项目进展和技术笔记。';
 
 export const PROJECTS_INTRO =
-  '项目分为具身智能和航天两个方向，涵盖电机控制、航天器位姿估计与三维可视化。';
+  '项目页收录已经开展的工作和可展示的成果。';
 
 export const PROJECTS_NOTE =
   '这些项目都在本地推进，暂时没有对应的公开仓库。想了解某一份的具体做法，邮件聊。';
@@ -37,14 +31,26 @@ export const PROJECT_GROUPS = [
   {
     key: 'embodied',
     title: '具身智能',
-    description: '让本体按预期运动，重点是永磁同步电机的无位置传感器控制。',
+    description: undefined,
   },
   {
     key: 'space',
     title: '航天',
     description: '从图像中估计航天器的相对位姿，用三维演示呈现模型的计算过程。',
   },
+  {
+    key: 'motor-control',
+    title: '电机控制',
+    description: '研究永磁同步电机的无位置传感器控制。',
+  },
+  {
+    key: 'embedded',
+    title: '嵌入式',
+    description: undefined,
+  },
 ] as const;
+
+export const HOME_TOPICS = PROJECT_GROUPS.map(({ title }) => title);
 
 export type ProjectStatus = 'active' | 'done' | 'tool';
 

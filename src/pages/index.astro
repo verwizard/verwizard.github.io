@@ -7,11 +7,11 @@ import { HOME_INTRO, HOME_TOPICS } from '../consts';
 const posts = await getPublishedPosts();
 ---
 
-<BaseLayout title="具身智能与航天">
+<BaseLayout title="研究与实践">
   <section class="home-intro">
-    <h1 class="home-intro__title">具身智能与航天</h1>
+    <h1 class="home-intro__title">研究与实践</h1>
     <p class="home-intro__lead">{HOME_INTRO}</p>
-    <ul class="home-intro__topics" aria-label="研究方向">
+    <ul class="home-intro__topics" aria-label="关注方向">
       {HOME_TOPICS.map((topic) => <li>{topic}</li>)}
     </ul>
     <div class="home-intro__actions">
