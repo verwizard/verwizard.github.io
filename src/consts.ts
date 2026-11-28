@@ -25,11 +25,10 @@ export const HOME_INTRO =
 export const HOME_TOPICS = [
   '具身智能 · 电机控制',
   '航天 · 位姿估计',
-  '工业过程 · 回路整定',
 ] as const;
 
 export const PROJECTS_INTRO =
-  '项目按方向分三组：具身智能是电机控制与系统辨识，航天是航天器位姿估计与视觉处理，工业过程是回路整定与监控。下面按这三组列出，进度和形态都照实写。';
+  '项目分为具身智能和航天两个方向，涵盖电机控制、航天器位姿估计与三维可视化。';
 
 export const PROJECTS_NOTE =
   '这些项目都在本地推进，暂时没有对应的公开仓库。想了解某一份的具体做法，邮件聊。';
@@ -38,17 +37,12 @@ export const PROJECT_GROUPS = [
   {
     key: 'embodied',
     title: '具身智能',
-    description: '让本体按预期运动：电机控制，以及为控制器服务的系统辨识。',
+    description: '让本体按预期运动，重点是永磁同步电机的无位置传感器控制。',
   },
   {
     key: 'space',
     title: '航天',
-    description: '从图像里把航天器的相对位姿量出来，视觉侧的基础工作也放在这里。',
-  },
-  {
-    key: 'industrial',
-    title: '工业过程',
-    description: '回路级的整定、监控与图纸分析，同一套回路方法在过程工业里的用法。',
+    description: '从图像中估计航天器的相对位姿，用三维演示呈现模型的计算过程。',
   },
 ] as const;
 

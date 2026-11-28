@@ -31,15 +31,9 @@ import { SITE } from '../consts';
 
     <h2>具身智能</h2>
 
-    <p>这一侧是让本体动起来的部分：电机控制落在执行，系统辨识把对象模型弄清楚。</p>
-
     <p>
       <strong>无位置传感器电机控制</strong> —— PMSM 的 FOC。有感部分作为入门过渡，主线放在无感。按「抓文献
       → 复现 baseline → 提假设 → 跑实验」的顺序推进，仿真侧用 MATLAB/Simulink 搭 SPMSM 模型。
-    </p>
-
-    <p>
-      <strong>系统辨识</strong> —— 从输入输出记录反推对象模型，方法是最小二乘与 ARX，配套数据预处理、模型阶次选择与验证脚本。模型先准，控制器的整定才有依据。
     </p>
 
     <h2>航天</h2>
@@ -51,7 +45,7 @@ import { SITE } from '../consts';
     </p>
 
     <p>
-      <strong>可视化与基础视觉</strong> —— SPNv2 的前向计算、反向传播与优化循环做成了浏览器端的三维演示，      用来看清每一步在做什么；另有一组不依赖训练的经典分割，HSV 阈值加形态学，输出二值掩膜与轮廓。
+      <strong>三维可视化</strong> —— 用浏览器端的三维演示呈现 SPNv2 的前向计算、反向传播与优化循环。
     </p>
 
     <p>具体在做的项目列在<a href="/projects/">项目</a>页。</p>
@@ -70,11 +64,11 @@ import { SITE } from '../consts';
       <tbody>
         <tr>
           <th scope="row">具身智能</th>
-          <td>MATLAB / Simulink、FOC、SVPWM、最小二乘、ARX、Bode 与稳定裕度分析</td>
+          <td>MATLAB / Simulink、FOC、SVPWM、Bode 与稳定裕度分析</td>
         </tr>
         <tr>
           <th scope="row">航天</th>
-          <td>Python、PyTorch、OpenCV、NumPy / SciPy / scikit-image、SPNv2、6-DoF 位姿</td>
+          <td>Python、PyTorch、OpenCV、NumPy / SciPy、SPNv2、6-DoF 位姿</td>
         </tr>
         <tr>
           <th scope="row">前端工具</th>

@@ -19,7 +19,7 @@ const projects = defineCollection({
   schema: z.object({
     title: z.string().min(1),
     // 与 consts.ts 的 PROJECT_GROUPS 保持一致
-    group: z.enum(['embodied', 'space', 'industrial']),
+    group: z.enum(['embodied', 'space']),
     status: z.enum(['active', 'done', 'tool']),
     summary: z.string().min(20).max(400),
     tags: z.array(z.string()).min(1),
@@ -27,7 +27,7 @@ const projects = defineCollection({
     links: z
       .array(z.object({ label: z.string(), href: z.string() }))
       .default([]),
-    // 预留：后续嵌入 PID 整定平台、SPNv2 三维可视化等自包含静态工具
+    // 预留：后续嵌入 SPNv2 三维可视化等自包含静态工具
     embed: z
       .object({
         src: z.string(),
