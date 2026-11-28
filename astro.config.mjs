@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import { unified } from '@astrojs/markdown-remark';
 import sitemap from '@astrojs/sitemap';
 import { rehypeTableWrap } from './src/lib/rehype-table-wrap.mjs';
 
@@ -7,6 +8,7 @@ import { rehypeTableWrap } from './src/lib/rehype-table-wrap.mjs';
 export default defineConfig({
   site: 'https://verwizard.github.io',
   trailingSlash: 'always',
+  compressHTML: true,
   build: {
     format: 'directory',
   },
@@ -18,7 +20,7 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    rehypePlugins: [rehypeTableWrap],
+    processor: unified({ rehypePlugins: [rehypeTableWrap] }),
     shikiConfig: {
       // 双主题：产物只输出 --shiki-light / --shiki-dark CSS 变量，
       // 具体用哪套由 styles/prose.css 按 data-theme 决定。
